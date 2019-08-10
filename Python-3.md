@@ -1,9 +1,24 @@
 ## macOS
 
+### Installing pyenv with Homebrew
+
+```bash
+brew install pyenv
+```
+
+See the [pyenv GitHub](https://github.com/pyenv/pyenv) to learn more on how to configure `pyenv`.
+
 ### Installing OpenCV with Homebrew
+
+Ensure that the system version of Python is active before installing OpenCV (for details on why, click [here](https://github.com/yyuu/pyenv/issues/106)):
 
 ```bash
 pyenv shell system
+```
+
+Then, install OpenCV:
+
+```bash
 brew install opencv
 ```
 
