@@ -9,7 +9,15 @@ brew install opencv
 
 ### Creating a Python virtual environment
 
-As of this writing the [OpenCV Homebrew formula](https://formulae.brew.sh/formula/opencv) is built with Python 3.7.4. Create a `.python-version` file specifying the same Python version.
+As of this writing the [OpenCV Homebrew formula](https://formulae.brew.sh/formula/opencv) is built with Python 3.7.4.
+
+Install the same Python version with `pyenv`:
+
+```bash
+pyenv install 3.7.4
+```
+
+Create a `.python-version` file specifying the same Python version:
 
 ```bash
 echo "3.7.4" > .python-version
@@ -41,6 +49,12 @@ To verify that it's working, run the Python interpreter and try to import OpenCV
 import cv2
 ```
 
+Also, try running the sample program:
+
+```bash
+python detection.py
+```
+
 ### Known issues
 
 Running `python detection.py` results in the following error on macOS Mojave:
@@ -52,4 +66,4 @@ Traceback (most recent call last):
 cv2.error: OpenCV(4.1.0) /tmp/opencv-20190505-12101-14vk1fh/opencv-4.1.0/modules/imgproc/src/color.cpp:182: error: (-215:Assertion failed) !_src.empty() in function 'cvtColor'
 ```
 
-[macOS Mojave requires apps to authorize permission to use the camera](https://github.com/opencv/opencv/issues/12763#issuecomment-427990477). It also requires using Apple's built-in Terminal or iTerm, but not in an integrated Terminal like Visual Studio Code.
+[macOS Mojave requires apps to authorize permission to use the camera](https://github.com/opencv/opencv/issues/12763#issuecomment-427990477). It also requires using Apple's built-in Terminal or iTerm, but not in an integrated Terminal like Visual Studio Code. When prompted, allow the Terminal application to access the camera. It should run when running the program again.
