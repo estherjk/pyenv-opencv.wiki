@@ -62,6 +62,7 @@ To verify that it's working, run the Python interpreter and try to import OpenCV
 
 ```py
 import cv2
+print(cv2.__version__)
 ```
 
 Also, try running the sample program:
@@ -81,4 +82,4 @@ Traceback (most recent call last):
 cv2.error: OpenCV(4.1.0) /tmp/opencv-20190505-12101-14vk1fh/opencv-4.1.0/modules/imgproc/src/color.cpp:182: error: (-215:Assertion failed) !_src.empty() in function 'cvtColor'
 ```
 
-[macOS Mojave requires apps to authorize permission to use the camera](https://github.com/opencv/opencv/issues/12763#issuecomment-427990477). It also requires using Apple's built-in Terminal or iTerm, but not in an integrated Terminal like Visual Studio Code. When prompted, allow the Terminal application to access the camera. It should run when running the program again.
+[macOS Mojave requires apps to authorize permission to use the camera](https://github.com/opencv/opencv/issues/12763#issuecomment-427990477). When prompted, allow the Terminal application to access the camera. It should run when running the program again.
